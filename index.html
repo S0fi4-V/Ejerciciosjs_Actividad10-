@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        body{
+            margin: 0;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            background-color: #f3ceff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header{
+            background-color: #710197;
+            color: white;
+            text-align: center;
+            padding: 1.5em;
+            align-items: first baseline;
+        }
+
+        .container{
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card{
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            padding: 20px;
+            text-align: center;
+
+        }
+
+        .card h2{
+            margin-bottom: 10px;
+            font-size: 1.5em;
+            color: #333;
+        }
+
+        .card p{
+            font-size: 1em;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .card button{
+            background-color: #140121;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 1em;
+
+        }
+
+        .card button:hover{
+            background-color: #890095;
+        }
+    </style>
+</head>
+<header>
+    <h1>ACTIVIDAD 10</h1>
+    <p>Sofía Valeria López Martínez</p>
+</header>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Ejercicio 1</h2>
+            <button onclick="window.location.href = 'index.html'"> Ver</button>
+        </div>
+
+        <div class="card">
+            <h2>Ejercicio 2</h2>
+            <button onclick="window.location.href = 'index2.html'"> Ver</button>
+        </div>
+    </div>
+</body>
+
+</html>
